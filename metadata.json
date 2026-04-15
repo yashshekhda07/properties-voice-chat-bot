@@ -1,0 +1,7 @@
+{
+  "name": "Voice AI Assistant",
+  "description": "Personally trained AI assistant for WA Bridge to handle customer calls professionally and efficiently.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
